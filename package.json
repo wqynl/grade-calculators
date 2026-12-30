@@ -24,8 +24,8 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/OWNER/grade-calculators"
+    "url": "https://github.com/wqynl/grade-calculators"
   },
   "homepage": "https://finalsolver.com",
-  "bugs": "https://github.com/OWNER/grade-calculators/issues"
+  "bugs": "https://github.com/wqynl/grade-calculators/issues"
 }
