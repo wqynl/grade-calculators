@@ -1,0 +1,31 @@
+{
+  "name": "grade-calculators",
+  "version": "1.0.0",
+  "description": "Pure, dependency-free grade and GPA math for US high school and college: final-exam scoring, weighted gradebooks, cumulative GPA, and words-to-pages conversion.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types test/verify.ts"
+  },
+  "keywords": [
+    "grade-calculator",
+    "gpa",
+    "gpa-calculator",
+    "final-grade",
+    "weighted-average",
+    "cumulative-gpa",
+    "words-to-pages",
+    "education",
+    "student"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/OWNER/grade-calculators"
+  },
+  "homepage": "https://finalsolver.com",
+  "bugs": "https://github.com/OWNER/grade-calculators/issues"
+}
