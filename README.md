@@ -5,7 +5,7 @@ Pure, dependency-free grade and GPA math for US high school and college.
 30 exported functions covering the questions students actually ask: *what do I need on my final*, *what's my grade if I score X*, *what's my GPA after this semester*, *is my target still reachable*. Every function is pure, synchronous, and returns `null` instead of throwing when the inputs can't produce a meaningful answer.
 
 ```bash
-npm install grade-calculators
+npm install github:wqynl/grade-calculators
 ```
 
 ```ts
@@ -24,10 +24,10 @@ Grade calculators look trivial until you handle the real cases: ungraded categor
 ## Install
 
 ```bash
-npm install grade-calculators
+npm install github:wqynl/grade-calculators
 ```
 
-No dependencies. Ships TypeScript source; run it through your bundler or Node's `--experimental-strip-types`.
+Installed straight from GitHub — this package is not published to npm. No dependencies. Ships TypeScript source; run it through your bundler or Node's `--experimental-strip-types`.
 
 ## API
 
